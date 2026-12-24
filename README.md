@@ -43,6 +43,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Respeecher](https://www.respeecher.com/)** | Professional voice cloning and audio post-production service. | $4M Funding | Free 3-day trial. Paid starts at $200/mo. |
 | **[Coqui Studio](https://coqui.ai/)** | Voice AI platform with open-source roots and high customization. | $3.4M Funding (Shut down) | N/A (Shut down) |
 | **[PlayHT](https://play.ht/)** | Fast and natural text-to-speech with strong voice cloning capabilities. | $2M Funding | Free tier (12,500 chars). Paid starts at $39/mo. |
+| **[MartLLM](https://martllm.com/)** | Multi-provider API marketplace that resells ElevenLabs, Cartesia, MiniMax and Qwen voices alongside clone models, so the same key reaches several engines. | Independent, bootstrapped, Warsaw | No free tier, $5 minimum top-up. $0.0072 per 1K characters for Eleven Flash v2; failed calls cost $0. |
 
 ## 💻 Open-Source GitHub Projects
 
